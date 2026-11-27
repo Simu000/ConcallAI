@@ -42,7 +42,7 @@ This starts:
 ## Project Structure
 
 ```
-finosauras-concall/
+ConcallAI/
 ├── app/
 │   ├── config.py        # All config: API keys, paths, target companies, headers
 │   ├── ingestor.py      # Stage 1 — Watch & Ingest (NSE + BSE scraper + PDF downloader)
