@@ -19,7 +19,7 @@ Listed Indian companies file their quarterly earnings call transcripts as PDFs o
 
 ```bash
 # 1. Clone and enter the repo
-cd finosauras-concall
+cd ConcallAI
 
 # 2. Copy and fill in your API key
 cp .env.example .env
