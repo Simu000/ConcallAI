@@ -1,4 +1,4 @@
-# Finosauras Concall Intelligence
+# ConcallAI
 
 **AI-powered real-time pipeline for Indian earnings conference call transcripts**
 
