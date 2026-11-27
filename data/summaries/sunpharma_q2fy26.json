@@ -1,0 +1,75 @@
+{
+  "company": "Sun Pharmaceutical Industries Ltd",
+  "scrip_code": "524715",
+  "nse_symbol": "SUNPHARMA",
+  "quarter": "Q2 FY26",
+  "call_date": "2025-10-30",
+  "source": "BSE",
+  "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/example_sunpharma_q2fy26.pdf",
+  "tldr": [
+    "Sun Pharma Q2 FY26 revenue at ₹13,120 crore, up 10.2% YoY; US formulations revenue up 9% YoY to $462 million.",
+    "India business grew 11% YoY, outpacing IPM growth of ~8%; specialty and branded generics driving outperformance.",
+    "EBITDA margin expanded 80 bps YoY to 27.3%; operating leverage from India and US specialty offsetting R&D step-up.",
+    "Ilumya (risankizumab) US market share growing; Winlevi and Levulan performing in-line; Leqselvi launch preparation underway.",
+    "R&D spend at 7.1% of sales; pipeline of 7 NCEs and specialty products progressing through Phase 2/3 globally."
+  ],
+  "management_commentary": [
+    "MD Dilip Shanghvi: 'Our specialty business in the US is the clearest differentiator for Sun Pharma vs peers. We are building a sustainable, differentiated franchise.'",
+    "CFO C.S. Muralidharan: 'Margin expansion is structural, not one-off — driven by portfolio mix shift to specialty and branded.'",
+    "Management highlighted strong traction in dermatology and ophthalmology — both areas of long-term strategic focus.",
+    "API business recovered; global generic segment showed muted growth due to pricing pressure in certain commoditised molecules.",
+    "Management confident in US specialty trajectory: 'We expect our specialty revenue in the US to cross $1 billion run-rate in FY27.'"
+  ],
+  "guidance": [
+    "Revenue growth guidance: 'low-to-mid teens' on a constant currency basis for FY26.",
+    "EBITDA margin: 'broadly stable to slightly expanding' — management guiding toward 27-28% range for the year.",
+    "US specialty revenue run-rate target of $1 billion+ by FY27.",
+    "R&D spend to remain at 7-8% of revenues for FY26 as pipeline programs advance.",
+    "Capex guidance of ₹1,800-2,000 crore for FY26 — primarily for specialty manufacturing capacity and upgrades."
+  ],
+  "segment_performance": [
+    {"segment": "US Formulations", "notes": "Revenue $462 million, up 9% YoY. Specialty growing strongly (Ilumya, Winlevi). Base generics slightly under pressure. Leqselvi (alopecia areata) launch expected in H2 FY26."},
+    {"segment": "India Formulations", "notes": "Revenue ₹4,320 crore, up 11% YoY. Outpacing IPM. Specialty brands (Absorica, Volini, Dexona) growing strongly."},
+    {"segment": "Emerging Markets (EM)", "notes": "Revenue $218 million, up 6% YoY in CC. South Africa and Russia remain key; CIS softness from currency."},
+    {"segment": "Rest of World (RoW)", "notes": "Revenue $136 million, up 7% YoY. Europe and other regulated markets showing steady growth."},
+    {"segment": "Global Generics (ex-US/India)", "notes": "Muted; pricing pressure in key molecules. Management not focused on this segment for growth."},
+    {"segment": "API", "notes": "Revenue ₹895 crore, up 5% YoY. Recovery after destocking; external API demand stabilizing."}
+  ],
+  "key_metrics": [
+    {"metric": "Total Revenue", "value": "₹13,120 crore", "context": "Up 10.2% YoY; constant currency growth ~12%"},
+    {"metric": "EBITDA", "value": "₹3,582 crore", "context": "Margin at 27.3%; up 80 bps YoY"},
+    {"metric": "Net Profit", "value": "₹2,838 crore", "context": "Up 7.9% YoY; R&D step-up weighed on PAT growth"},
+    {"metric": "US Revenue", "value": "$462 million", "context": "Up 9% YoY; specialty driving growth"},
+    {"metric": "India Revenue", "value": "₹4,320 crore", "context": "Up 11% YoY; outpacing IPM"},
+    {"metric": "R&D Spend", "value": "7.1% of sales", "context": "₹931 crore; NCE pipeline advancing"},
+    {"metric": "Ilumya US Market Share", "value": "~6.2%", "context": "In IL-23 inhibitor class; growing sequentially"},
+    {"metric": "Capex (H1 FY26)", "value": "₹920 crore", "context": "On track for FY26 guidance of ₹1,800-2,000 crore"}
+  ],
+  "notable_qa": [
+    {
+      "question": "What is the launch timeline for Leqselvi and what market opportunity do you size for it?",
+      "answer": "Leqselvi has FDA approval and we expect to launch it in the US in Q3 FY26. The alopecia areata market is currently dominated by Pfizer's Litfulo and Lilly's Olumiant. It is a competitive space but we believe our dermatology relationships and the drug's profile give us a viable path to meaningful market share over 2-3 years. We won't quantify the opportunity yet — it's early.",
+      "asked_by": "Damayanti Kerai, HSBC"
+    },
+    {
+      "question": "Your global generics business has been flat for 2-3 quarters. Is there a structural issue, or is this destocking and pricing pressure?",
+      "answer": "It's largely pricing pressure in commoditised molecules, particularly in certain regulated markets outside the US. We are not chasing volume in generics where the economics don't work. Our strategy is to keep shifting portfolio mix toward specialty and branded — that's where we invest, and that's where the returns are.",
+      "asked_by": "Vishal Manchanda, Systematix"
+    },
+    {
+      "question": "On the USFDA inspection risk — you have several plants that have been under observation. Any update?",
+      "answer": "We are in constant engagement with USFDA on our facilities. We have addressed the observations at our Halol and Mohali facilities and have submitted responses. We have not received an import alert or warning letter status update this quarter. We remain committed to meeting the highest regulatory standards and are cautiously optimistic about resolution.",
+      "asked_by": "Prakash Agarwal, Axis Capital"
+    }
+  ],
+  "risks": [
+    "USFDA inspection risk at Halol, Mohali, and other facilities — potential for import alerts.",
+    "Pricing pressure in commoditised generic molecules in regulated markets.",
+    "Currency volatility in emerging markets (CIS, South Africa) could impact EM segment growth.",
+    "Leqselvi faces strong incumbents (Pfizer, Lilly) in the alopecia areata market.",
+    "R&D pipeline risk — NCE failures are inherent at Phase 2/3 stage.",
+    "Competition intensifying in Ilumya's IL-23 segment from newer entrants."
+  ],
+  "management_tone": "confident and focused",
+  "sentiment_score": 0.65
+}

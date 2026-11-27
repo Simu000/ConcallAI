@@ -1,0 +1,74 @@
+{
+  "company": "HDFC Bank Ltd",
+  "scrip_code": "500180",
+  "nse_symbol": "HDFCBANK",
+  "quarter": "Q2 FY26",
+  "call_date": "2025-10-19",
+  "source": "NSE",
+  "source_url": "https://www.nseindia.com/api/corporate-announcements?index=equities&symbol=HDFCBANK",
+  "tldr": [
+    "HDFC Bank Q2 FY26 net interest margin compressed to 3.46% — the focus of most analyst questions on the call.",
+    "Net profit at ₹16,821 crore, up 5.3% YoY; advances grew 7.0% YoY to ₹25.19 lakh crore.",
+    "Management committed to maintaining LCR above 110% while guiding deposit-led balance sheet growth.",
+    "Gross NPA ratio stable at 1.36%; credit cost guidance of 40-50 bps maintained for FY26.",
+    "Branch expansion on track: 675 new branches added in H1 FY26; rural and semi-urban focus continuing."
+  ],
+  "management_commentary": [
+    "MD & CEO Sashidhar Jagdishan: 'We are deliberately managing the loan-to-deposit ratio lower. Our strategy is deposit-first.'",
+    "Deputy MD Bhavesh Zaveri: 'NIM compression is temporary — driven by our conscious deceleration of high-yield unsecured loans.'",
+    "Management reiterated 'no compromise on asset quality' as a core principle even at the cost of near-term growth.",
+    "HDFC Bank is investing heavily in rural and semi-urban expansion — 'the next phase of India's banking franchise'.",
+    "Management noted that the credit card and personal loan segments are being intentionally slowed given system-level stress signals."
+  ],
+  "guidance": [
+    "Loan growth guidance: 'broadly in line with or slightly below nominal GDP growth' for FY26 — implying ~12-14% YoY.",
+    "NIM to 'gradually recover' as deposit mix improves and high-cost HDFC Ltd liabilities mature and reprice.",
+    "Credit cost guidance maintained at 40-50 bps for FY26.",
+    "Capital adequacy (CRAR) remains comfortable at 19.6%; no near-term equity issuance planned.",
+    "Target of 1,500-2,000 new branches over FY26-FY28 reiterated."
+  ],
+  "segment_performance": [
+    {"segment": "Retail Loans", "notes": "Home loans growing steadily; personal loans and credit cards deliberately slowed. Auto loans remain healthy."},
+    {"segment": "Corporate & Wholesale Banking", "notes": "Strong demand in infrastructure and working capital. Yield compression due to mix shift to lower-risk corporates."},
+    {"segment": "SME / MSME", "notes": "Growing in line with overall book. No increase in delinquencies noted in this segment."},
+    {"segment": "Treasury", "notes": "Gains from bond portfolio as yields softened slightly; MTM positive during the quarter."},
+    {"segment": "International", "notes": "Modest contribution; not a strategic priority in near term."}
+  ],
+  "key_metrics": [
+    {"metric": "Net Interest Margin (NIM)", "value": "3.46%", "context": "Down ~8 bps QoQ; management attributes to loan mix shift and high-cost liabilities"},
+    {"metric": "Net Profit", "value": "₹16,821 crore", "context": "Up 5.3% YoY; in-line with street estimates"},
+    {"metric": "Net Interest Income (NII)", "value": "₹30,114 crore", "context": "Up 10.0% YoY"},
+    {"metric": "Gross NPA", "value": "1.36%", "context": "Stable QoQ; Net NPA at 0.41%"},
+    {"metric": "Loan Growth (YoY)", "value": "7.0%", "context": "Advances at ₹25.19 lakh crore; intentionally moderated"},
+    {"metric": "Deposit Growth (YoY)", "value": "15.1%", "context": "CASA ratio at 34.1%; term deposits growing faster"},
+    {"metric": "CRAR", "value": "19.6%", "context": "Tier-1 at 17.2%; well above regulatory minimum"},
+    {"metric": "Credit Cost", "value": "~45 bps", "context": "Within 40-50 bps guidance; slippages stable"}
+  ],
+  "notable_qa": [
+    {
+      "question": "NIM is now 3.46% — the market expected stabilization. When do you expect it to bottom out and start recovering?",
+      "answer": "The compression this quarter is largely driven by the HDFC Ltd liability book repricing and our deliberate moderation of high-yield retail loans. We expect NIM to bottom in Q3 FY26 and gradually recover from Q4 onwards as the high-cost liabilities mature. I won't give a specific number, but directionally we are past the worst.",
+      "asked_by": "Mahrukh Adajania, Nuvama Institutional Equities"
+    },
+    {
+      "question": "Your LDR is at 85%. Is that where you want it, and how long will it take to reach your comfortable level?",
+      "answer": "We want to bring LDR to the high 70s over the next 6-8 quarters. Deposit mobilization is the priority. We are not chasing loan growth at the cost of a stretched liability side. This is a medium-term journey, not a one-quarter fix.",
+      "asked_by": "Prakhar Sharma, Jefferies"
+    },
+    {
+      "question": "Is there any systemic credit quality deterioration you are seeing in the microfinance or small-ticket unsecured segment?",
+      "answer": "We are watchful. We have deliberately reduced our exposure to small-ticket unsecured loans — that is reflected in the loan growth number. Within our portfolio, we are not seeing meaningful deterioration. Our credit cost guidance of 40-50 bps is unchanged, which should give you a sense of our confidence in portfolio quality.",
+      "asked_by": "Kunal Shah, Citibank"
+    }
+  ],
+  "risks": [
+    "NIM recovery timeline uncertain — depends on deposit mix improvement and liability repricing.",
+    "Moderated loan growth reduces near-term revenue potential.",
+    "System-level stress in small-ticket unsecured lending (microfinance, personal loans) could spill over.",
+    "CASA ratio at 34.1% is below the bank's historical average — indicates rising cost of deposits.",
+    "Regulatory risk: RBI's LCR norms and any further tightening of unsecured lending guidelines.",
+    "Competitive pressure from SFBs and fintechs in rural and digital lending."
+  ],
+  "management_tone": "measured and defensive",
+  "sentiment_score": 0.1
+}

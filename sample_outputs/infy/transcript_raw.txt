@@ -1,0 +1,87 @@
+INFOSYS LIMITED
+Q2 FY26 Earnings Conference Call Transcript
+October 16, 2025
+
+[Moderator]
+Ladies and gentlemen, good evening and welcome to the Infosys Q2 FY26 Earnings Conference Call. I am your moderator for today. As a reminder, all participant lines are in listen-only mode. There will be an opportunity for you to ask questions after the presentation. Should you need assistance during the conference call, please signal an operator by pressing star then zero on your touch-tone phone. Please note that this conference is being recorded.
+
+I now hand the conference over to Mr. Sandeep Mahindroo, Head of Investor Relations. Thank you and over to you, Mr. Mahindroo.
+
+[Sandeep Mahindroo – Head of Investor Relations]
+Thank you. Good evening and welcome to the Infosys Q2 FY26 earnings call. Joining us today is CEO Salil Parekh and CFO Jayesh Sanghrajka. We will begin with a brief overview of the quarter, followed by a Q&A session. Certain statements in this call regarding our business outlook may be construed as forward-looking. Please refer to our regulatory filings for risk factors.
+
+[Salil Parekh – CEO]
+Thank you, Sandeep. Good evening, everyone. We delivered another strong quarter. Revenue grew 3.3% sequentially in constant currency, and we have raised our full-year guidance to 4.5-5.0% constant currency growth. This reflects the confidence we have in our pipeline and the momentum we are seeing across geographies and verticals.
+
+Our AI-first strategy is working. Infosys Topaz now has over 300 active client engagements, and we have won deals with Topaz as a central component worth more than $2 billion in total contract value since launch. The large deal TCV of $2.4 billion this quarter is the highest we have delivered in six quarters. 48% of that is net new — that is, new scope rather than renewals.
+
+Manufacturing was our standout segment this quarter — up over 5% sequentially in constant currency. BFSI is recovering, particularly in North America banking. Europe has stabilized and is showing early signs of recovery, which is encouraging. We are, of course, still watchful. Retail and Communications, Media & Technology remain softer than we'd like, but even there the trajectory is improving.
+
+On the talent side — we added headcount this quarter for the first time in a while. Attrition came down to 13% on an LTM basis. We expect to continue hiring selectively in H2.
+
+[Jayesh Sanghrajka – CFO]
+Thank you, Salil. Good evening. Let me add color on margins. We delivered 21.1% operating margin in Q2, up 20 basis points sequentially. The improvement was driven by better utilization, operational efficiency, and favorable currency partly offset by compensation increments. We are on track for the 20-22% guidance band for FY26.
+
+Free cash flow was robust at $949 million, representing 103.2% conversion of net income. Our cash generation continues to be strong. Net income for the quarter was ₹6,506 crore, up 4.7% year-on-year.
+
+[Sandeep Mahindroo]
+Thank you, Salil and Jayesh. We will now open the floor for questions.
+
+[Moderator]
+Thank you. Ladies and gentlemen, we will now begin the question and answer session. The first question is from the line of Suresh Ganapathy from Macquarie. Please go ahead.
+
+[Suresh Ganapathy – Macquarie]
+Good evening. Congratulations on the raise. My question is on the guidance lift. What gives you that confidence? Is discretionary spending structurally recovering, or is this primarily deal ramp visibility?
+
+[Salil Parekh – CEO]
+Good question, Suresh. It's both. We have good line-of-sight from the deals we won in Q1 and Q2 that are now ramping. That alone would have justified raising our guidance. But on top of that, we are genuinely seeing discretionary spending pick up — especially in BFSI and manufacturing. It is not broad-based yet — retail and CMT are still soft — but the velocity of conversations has improved, and conversion rates on discretionary discussions are better than they were six months ago. We felt confident enough to lift the top of the guidance range.
+
+[Suresh Ganapathy – Macquarie]
+Understood. Thank you.
+
+[Moderator]
+Thank you. The next question is from Vibhor Singhal from Nuvama. Please go ahead.
+
+[Vibhor Singhal – Nuvama]
+Good evening. Can you quantify the Topaz AI platform revenue contribution? And is AI margin-dilutive at this stage?
+
+[Salil Parekh – CEO]
+Vibhor, we don't break out AI revenue as a separate line item — it is woven into client engagements across all our verticals. What I can tell you is that deals where Topaz is a central component account for over $2 billion in TCV since we launched the platform. On margins — AI is not dilutive. We embed AI capabilities into the pricing and delivery model of our engagements. If anything, AI-led productivity helps us deliver with better economics.
+
+[Vibhor Singhal – Nuvama]
+That's helpful. Thank you.
+
+[Moderator]
+Thank you. The next question is from Rahul Jain from Dolat Capital.
+
+[Rahul Jain – Dolat Capital]
+Thanks. Europe was flagged as a risk in prior quarters. What's your H2 outlook for the region?
+
+[Salil Parekh – CEO]
+Rahul, we are cautiously optimistic on Europe. Germany and France remain soft — the macro environment there is challenging and clients are still careful about discretionary commitments. But UK has been showing sequential improvement, and we're seeing some green shoots in Benelux and the Nordics. Our expectation is that Europe will be flat-to-slightly-positive in H2 relative to H1. We're not calling a full recovery, but the direction has changed.
+
+[Rahul Jain – Dolat Capital]
+Fair enough. Thank you.
+
+[Moderator]
+Thank you. Ladies and gentlemen, we will now take the last question. This is from the line of Nitin Padmanabhan from Investec.
+
+[Nitin Padmanabhan – Investec]
+Thank you. On attrition — it came down to 13%. Is that sustainable? And what's your fresher intake plan for FY26?
+
+[Nilanjan Roy – Head of HR, substituting]
+Nitin, we believe the 13% level is sustainable. The labor market has normalized compared to the peak of FY23. We are being selective about hiring — bringing in freshers for training pipelines and laterals for specific skill needs like AI, cloud, and cybersecurity. We expect net additions to continue in Q3 and Q4 as large deals ramp up.
+
+[Nitin Padmanabhan – Investec]
+Thank you.
+
+[Moderator]
+Thank you. Ladies and gentlemen, that was the last question for today. I would now hand the conference over to the management for closing comments.
+
+[Salil Parekh – CEO]
+Thank you all for joining. We are pleased with the quarter and confident in our improved guidance. Our AI-first strategy, the strength of our large deal pipeline, and improving discretionary trends give us good momentum as we head into H2. Thank you.
+
+[Moderator]
+On behalf of Infosys Limited, that concludes this conference. Thank you for joining us and you may now disconnect your lines.
+
+[End of Transcript]

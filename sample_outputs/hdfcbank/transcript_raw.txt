@@ -1,0 +1,64 @@
+HDFC BANK LIMITED
+Q2 FY26 Earnings Conference Call — Transcript Excerpt
+October 19, 2025
+
+[Moderator]
+Good evening. Welcome to the HDFC Bank Q2 FY26 Earnings Conference Call. With us today are Mr. Sashidhar Jagdishan, MD & CEO; Mr. Bhavesh Zaveri, Deputy MD; and Mr. Srinivasan Vaidyanathan, CFO. I now hand over to Mr. Jagdishan.
+
+[Sashidhar Jagdishan — MD & CEO]
+Thank you. Good evening, everyone. Let me begin with the headlines. Net profit for Q2 FY26 was ₹16,821 crore, up 5.3% year-on-year. Net interest income came in at ₹30,114 crore, up 10% year-on-year. The quarter was characterized by deliberate balance sheet management — we moderated loan growth in line with our deposit mobilization strategy.
+
+Net interest margin was 3.46%, which I know is a focal point. Let me address it directly: the compression reflects two things. First, the natural repricing of the high-cost liabilities we inherited from the HDFC Ltd merger. Those are maturing, and as they roll off, the cost of funds will come down. Second, we have consciously slowed origination in high-yield unsecured retail — specifically personal loans and credit cards — given the stress signals we see at the system level. This is a deliberate portfolio quality decision, not a demand issue. We will not compromise on asset quality for near-term yield.
+
+Asset quality: Gross NPA stable at 1.36%, net NPA at 0.41%. Credit cost was approximately 45 basis points, within our 40-50 basis point guidance.
+
+On deposits — we added strongly. Deposit growth was 15.1% year-on-year. The CASA ratio is at 34.1%; term deposits are growing faster because of competitive rates. We are comfortable with this and expect CASA to recover as rates normalize. Loan-to-deposit ratio is at 85% — above where we want to be. We are bringing this down to the high 70s over the next 6-8 quarters by prioritizing deposit growth over loan growth.
+
+Branch network: we added 675 branches in H1. We are on track for our multi-year target of 1,500-2,000 branches over FY26-28, with an emphasis on tier-3 and below locations.
+
+[Srinivasan Vaidyanathan — CFO]
+On capital: CRAR at 19.6%, Tier-1 at 17.2%. The balance sheet is robust and we have no plans for near-term equity issuance.
+
+[Moderator]
+We will now open for questions. First question from Mahrukh Adajania, Nuvama.
+
+[Mahrukh Adajania — Nuvama Institutional Equities]
+Thank you. Sir, NIM is now at 3.46% and the market was hoping for stabilization. Can you help us understand when this bottoms? And give us a range, if possible.
+
+[Sashidhar Jagdishan — MD & CEO]
+Mahrukh, I won't give you a pinpoint number because a lot depends on the trajectory of interest rates and deposit mix. But what I can say is that the core drivers of compression — the HDFC Ltd liability repricing and our loan mix decisions — are well understood. The HDFC Ltd liabilities will largely have repriced by Q3-Q4 of FY26. So we expect NIM to bottom around Q3 and begin a gradual recovery from Q4 onwards. Directionally, I would say we are past the worst.
+
+[Mahrukh Adajania — Nuvama Institutional Equities]
+Thank you, that's clear.
+
+[Moderator]
+Next question from Prakhar Sharma, Jefferies.
+
+[Prakhar Sharma — Jefferies]
+Sir, the LDR at 85% — when do you get comfortable? And does this limit your ability to support credit demand?
+
+[Sashidhar Jagdishan — MD & CEO]
+Prakhar, we want to be in the high 70s — say 78-79%. Getting there is a 6 to 8 quarter journey. In the interim, yes, loan growth will be moderated. This is not limiting demand — demand is healthy. It is a conscious balance sheet management decision. We believe a stable, well-funded balance sheet is worth more in the long run than chasing near-term loan growth at the expense of funding stability.
+
+[Prakhar Sharma — Jefferies]
+Understood. Thank you.
+
+[Moderator]
+Next question from Kunal Shah, Citibank.
+
+[Kunal Shah — Citibank]
+Sir, on credit quality in microfinance and small-ticket personal loans — is there any concern at the portfolio level?
+
+[Sashidhar Jagdishan — MD & CEO]
+Kunal, we are watchful. We monitor early indicators very carefully. At a system level, there is some stress visible in small-ticket unsecured — microfinance, small personal loans from digital lenders. We made a proactive call to reduce our origination in this segment several quarters ago. The result is that our exposure here is relatively limited. Within our portfolio, we are not seeing a meaningful pickup in delinquencies. Credit cost of 40-50 bps is our guidance and we stand by it.
+
+[Kunal Shah — Citibank]
+Thank you, Sir.
+
+[Moderator]
+Ladies and gentlemen, that concludes the Q&A. Mr. Jagdishan, over to you for closing remarks.
+
+[Sashidhar Jagdishan — MD & CEO]
+Thank you all. The fundamentals of our franchise remain strong. We are playing a long game — investing in distribution, managing liabilities carefully, maintaining asset quality. The near-term NIM pressure is real but manageable. We remain confident in the long-term earnings trajectory of HDFC Bank. Thank you.
+
+[End of Transcript Excerpt]

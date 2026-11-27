@@ -1,0 +1,71 @@
+{
+  "company": "Infosys Ltd",
+  "scrip_code": "500209",
+  "nse_symbol": "INFY",
+  "quarter": "Q2 FY26",
+  "call_date": "2025-10-16",
+  "source": "BSE",
+  "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/example_infy_q2fy26.pdf",
+  "tldr": [
+    "Infosys raised FY26 revenue growth guidance to 4.5-5% in constant currency, up from 3.75-4.5%.",
+    "Q2 FY26 revenue at $4.934 billion, up 3.3% QoQ in CC; operating margin at 21.1%, up 20 bps QoQ.",
+    "Large deal TCV at $2.4 billion — highest in six quarters, with 48% net-new deals.",
+    "Attrition declined to 13.0% (LTM) from 13.4% last quarter; headcount additions resumed.",
+    "AI-led transformation deals driving discretionary spend recovery across BFSI and manufacturing."
+  ],
+  "management_commentary": [
+    "CEO Salil Parekh: 'We are seeing broad-based momentum across geographies and verticals driven by our AI-first strategy.'",
+    "CFO Jayesh Sanghrajka: 'We are confident in our improved guidance range and expect margin improvement in H2.'",
+    "Management highlighted accelerating adoption of Infosys Topaz, their AI platform, with over 300 active client engagements.",
+    "Europe recovery noted as 'encouraging' after two quarters of weakness; North America remains strong.",
+    "Discretionary spending described as 'cautiously recovering' — not yet at pre-FY24 levels but directionally positive."
+  ],
+  "guidance": [
+    "FY26 CC revenue growth guidance raised to 4.5-5.0% (from 3.75-4.5%).",
+    "Operating margin guidance maintained at 20-22% for FY26.",
+    "Management expects H2 FY26 to be stronger than H1 on seasonality and deal ramp-ups.",
+    "Hiring guidance: net headcount additions expected in H2 FY26."
+  ],
+  "segment_performance": [
+    {"segment": "Financial Services (BFSI)", "notes": "Revenue grew 1.1% QoQ in CC; recovery noted in North America banking. Insurance sub-segment remained sluggish."},
+    {"segment": "Manufacturing", "notes": "Strongest quarter in four — up 5.2% QoQ in CC. Auto and industrial verticals driving demand."},
+    {"segment": "Energy, Utilities, Resources & Services", "notes": "Flat QoQ; some softness in upstream oil & gas offset by utilities transformation deals."},
+    {"segment": "Retail & Consumer", "notes": "Down 1.2% QoQ in CC. Retail clients remain cautious on discretionary tech spend."},
+    {"segment": "Communications, Media & Technology", "notes": "Up 2.3% QoQ in CC; Hi-Tech segment aided by AI infrastructure deals."}
+  ],
+  "key_metrics": [
+    {"metric": "Revenue (USD)", "value": "$4.934 billion", "context": "Q2 FY26; +3.3% QoQ in constant currency"},
+    {"metric": "Operating Margin", "value": "21.1%", "context": "+20 bps QoQ; in-line with guidance band"},
+    {"metric": "Net Income", "value": "₹6,506 crore", "context": "Up 4.7% YoY"},
+    {"metric": "Large Deal TCV", "value": "$2.4 billion", "context": "Highest in 6 quarters; 48% net-new"},
+    {"metric": "Attrition (LTM)", "value": "13.0%", "context": "Down from 13.4% in Q1 FY26"},
+    {"metric": "Headcount", "value": "314,015", "context": "Net additions resumed; down 0.1% YoY"},
+    {"metric": "Free Cash Flow", "value": "$949 million", "context": "FCF conversion at 103.2% of net income"}
+  ],
+  "notable_qa": [
+    {
+      "question": "What is driving the confidence to raise guidance? Is discretionary spend structurally recovering or is this deal-ramp driven?",
+      "answer": "Both. We have strong deal ramp visibility from Q1 wins, and we are seeing genuine recovery in discretionary spending in BFSI and manufacturing — not across the board, but enough to give us confidence in the upper end of guidance.",
+      "asked_by": "Suresh Ganapathy, Macquarie"
+    },
+    {
+      "question": "Can you quantify the Topaz AI platform revenue contribution? Is AI margin-dilutive at this stage?",
+      "answer": "We don't break out AI revenue separately. What I can say is that Topaz is part of deals worth over $2 billion TCV since launch. On margins, AI is not dilutive — it is embedded in our deals and we price it into our engagement economics.",
+      "asked_by": "Vibhor Singhal, Nuvama"
+    },
+    {
+      "question": "Europe was flagged as a risk. What's the outlook for FY26 H2 in Europe?",
+      "answer": "We are cautiously optimistic. Germany and France remain soft, but UK is showing sequential improvement. We expect Europe to be flat-to-slightly-positive in H2.",
+      "asked_by": "Rahul Jain, Dolat Capital"
+    }
+  ],
+  "risks": [
+    "Macro uncertainty in Europe; Germany and France remain soft.",
+    "Discretionary spending recovery is uneven — retail and CMT verticals still cautious.",
+    "Currency headwinds from USD appreciation could impact INR-reported numbers.",
+    "Pricing pressure in commoditised service lines (application maintenance).",
+    "Talent availability for specialized AI skills remains competitive."
+  ],
+  "management_tone": "cautiously optimistic",
+  "sentiment_score": 0.6
+}
